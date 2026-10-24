@@ -1,4 +1,3 @@
-import ImgSlider from "../ImgSlider";
 import PuntoPulso from "../PuntoPulso";
 import BoldText from "../BoldText";
 import { useLang } from "../../i18n/useLang";
@@ -22,17 +21,11 @@ export default function SobreMi() {
         </p>
       </div>
 
-      <div className="flex flex-col lg:flex-row items-center lg:items-start justify-between w-full max-w-6xl gap-8 lg:gap-16">
-        <div className="w-full lg:w-1/2 shrink-0">
-          <ImgSlider />
-        </div>
-
-        <div className="text-gray1 text-lg sm:text-xl font-semibold">
-          <div className="space-y-6">
-            {t.about.paragraphs.map((paragraph, i) => (
-              <p key={i}><BoldText text={paragraph} /></p>
-            ))}
-          </div>
+      <div className="w-full max-w-4xl text-gray1 text-lg sm:text-2xl font-semibold leading-relaxed text-center">
+        <div className="space-y-8">
+          {t.about.paragraphs.map((paragraph, i) => (
+            <p key={i}><BoldText text={paragraph} /></p>
+          ))}
         </div>
       </div>
 

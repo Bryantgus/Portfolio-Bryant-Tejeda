@@ -29,8 +29,6 @@
   "about": {
     "title": "Sobre Mi",
     "subtitle": "Conóceme mejor",
-    "photoAlt": "Foto de Bryant Tejeda",
-    "goToPhoto": "Ir a la foto",
     "paragraphs": [
       "Soy un desarrollador apasionado por crear aplicaciones web y móviles modernas, funcionales y bien diseñadas. Trabajo principalmente con **React**, **TypeScript**, **React Native** y **Node.js**, y disfruto construir soluciones donde la experiencia del usuario y la lógica del sistema tengan el mismo nivel de importancia.",
       "Me gusta ir más allá de simplemente hacer que una funcionalidad trabaje: **disfruto entender la lógica detrás de cada problema**, optimizar procesos y diseñar aplicaciones escalables y mantenibles. Siempre estoy aprendiendo nuevas herramientas y mejores prácticas para seguir creciendo como desarrollador **Full Stack** y construir productos de calidad."
@@ -63,7 +61,7 @@
       },
       "pyp": {
         "role": "Encargado del Área de Informática y Digitador",
-        "company": "P&P Consulteam",
+        "company": "P&P Consulteam (Taller de puertas, ventanas y más)",
         "period": "Febrero 2024 – Enero 2025",
         "bullets": [
           "Digitación y control en Excel de los cálculos de trabajo (desglose de perfiles de aluminio y vidrios por proyecto), la facturación y el inventario de materiales.",
