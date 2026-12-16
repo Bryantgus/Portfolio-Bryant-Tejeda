@@ -95,18 +95,6 @@
       "incabide": {
         "title": "INCABIDE – Auction Portal",
         "description": "Platform for the National Institute for the Custody and Administration of Seized Assets that manages the full public auction lifecycle: inventory, participants, guarantees, live auction and contracts"
-      },
-      "desglosalo": {
-        "title": "Desglosalo",
-        "description": "Custom software that digitizes window breakdowns, profile and glass cut optimization, job history and invoicing. Cut the calculation time per job from 20–25 to 5–7 minutes"
-      },
-      "dcv": {
-        "title": "Window Breakdown/Sketch",
-        "description": "Full Stack project for window breakdowns and window cut optimization. This project is still in progress"
-      },
-      "countryQuiz": {
-        "title": "Country Quiz Challenge",
-        "description": "How much do you know about countries in general? Find out with this little quiz and prove it"
       }
     }
   },

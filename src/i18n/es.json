@@ -95,18 +95,6 @@
       "incabide": {
         "title": "INCABIDE – Portal de Subastas",
         "description": "Plataforma para el Instituto Nacional de Custodia y Administración de Bienes Incautados que gestiona el ciclo completo de subastas públicas: inventario, participantes, garantías, subasta en vivo y contratos"
-      },
-      "desglosalo": {
-        "title": "Desglosalo",
-        "description": "Software a medida que digitaliza el desglose de ventanas, la optimización de cortes de perfiles y cristales, el historial de trabajos y la facturación. Redujo el cálculo de cada trabajo de 20–25 a 5–7 minutos"
-      },
-      "dcv": {
-        "title": "Desglose/Croquis de Ventana",
-        "description": "Proyecto Full Stack para desglose de ventanas y optimización de cortes de ventana. Este proyecto aún está en proceso"
-      },
-      "countryQuiz": {
-        "title": "Country Quiz Challenge",
-        "description": "¿Qué tanto sabes de países en general? Averígualo con este pequeño quiz y demuestra cuánto sabes"
       }
     }
   },
@@ -123,7 +111,7 @@
     "emailAlt": "Correo electrónico",
     "copyEmail": "Copiar email",
     "copied": "¡Copiado!",
-    "location": "RD, Santo Domingo",
+    "location": "Santo Domingo, República Dominicana",
     "locationAlt": "Ubicación"
   },
   "footer": {

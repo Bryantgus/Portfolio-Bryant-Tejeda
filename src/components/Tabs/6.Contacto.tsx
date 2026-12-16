@@ -36,9 +36,9 @@ export default function Contacto() {
         <PuntoPulso />
       </div>
 
-      <div className="max-w-3xl text-xl text-center px-5">
-        <div className="flex flex-wrap justify-center gap-3 items-center">
-          <img src={email} alt={t.contact.emailAlt} className="w-7 h-7 bg-white rounded-full" />
+      <div className="flex flex-col items-start gap-4 w-fit max-w-full text-xl">
+        <div className="flex flex-wrap gap-3 items-center">
+          <img src={email} alt={t.contact.emailAlt} className="w-7 h-7 shrink-0 bg-white rounded-full" />
           <a
             href={`mailto:${EMAIL}`}
             className="text-gray1 hover:text-green2 break-all text-lg sm:text-xl focus-visible:outline-2 focus-visible:outline-green2"
@@ -53,11 +53,9 @@ export default function Contacto() {
           </button>
           <span className="sr-only" role="status">{copied ? t.contact.copied : ''}</span>
         </div>
-      </div>
 
-      <div className="max-w-3xl text-xl text-center px-5 mt-5">
         <div className="flex gap-3 items-center">
-          <img src={location} alt={t.contact.locationAlt} className="w-7 h-7 bg-white rounded-full" />
+          <img src={location} alt={t.contact.locationAlt} className="w-7 h-7 shrink-0 bg-white rounded-full" />
           <p className="text-gray1">{t.contact.location}</p>
         </div>
       </div>
